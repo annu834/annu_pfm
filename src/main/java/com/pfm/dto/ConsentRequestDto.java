@@ -1,0 +1,13 @@
+package com.pfm.dto;
+
+import lombok.Data;
+
+import java.time.LocalDate;
+import java.util.UUID;
+
+@Data
+public class ConsentRequestDto {
+    private UUID userId;
+    private LocalDate fromDate;
+    private LocalDate toDate;
+}
